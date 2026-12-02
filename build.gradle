@@ -1,0 +1,8 @@
+repositories {
+    maven { url = "https://maven.terraformersmc.com/" }
+}
+
+dependencies {
+    // keep the generated minecraft / mappings / loader / fabric-api lines
+    modImplementation "com.terraformersmc:modmenu:${project.modmenu_version}"
+}
