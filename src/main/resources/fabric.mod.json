@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "toolvision",
+  "version": "1.0.0",
+  "name": "ToolVision",
+  "description": "Visual only: flat tool view, slow swing, motion blur, double screen.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.toolvision.ToolVisionClient"],
+    "modmenu": ["com.toolvision.ModMenuIntegration"]
+  },
+  "mixins": [
+    { "config": "toolvision.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
